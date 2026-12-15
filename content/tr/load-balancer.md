@@ -2,7 +2,7 @@
 title: Yük Dengeleyici (Load Balancer)
 status: Completed
 category: concept
-tags: ["infrastructure", "networking", ""]
+tags: ["altyapı", "ağ", ""]
 ---
 
 Yük dengeleyici, gelen ağ ve uygulama isteklerini bir uygulamanın birden çok örneği (instance) arasında verimli bir şekilde paylaştıran bir araçtır.
@@ -19,6 +19,6 @@ Ancak yatay ölçekleme yeni bir zorluğu da beraberinde getirir: Gelen trafik t
 
 ## Nasıl Yardımcı Olur
 
-Yük dengeleyiciler, gelen tüm istekleri belirlenen bir algoritmaya (örneğin eşit paylaşımlı veya yüzdelik ağırlıklı) göre dinamik olarak birden çok servis örneğine dağıtır.
-Bu sayede bir servis örneğinin aşırı yüklenmesi, diğerlerinin ise atıl kalması engellenir.
-Özetle yükü sistem genelinde dengeli bir biçimde yayarak uygulamaların genel performansını, [güvenilirliğini](/tr/reliability/) ve nihai kullanıcı deneyimini güvence altına alır.
+Yük dengeleyiciler, gelen tüm istekleri birden fazla hizmete dinamik olarak dağıtır; böylece hiçbir hizmete aşırı miktarda yük binmezken diğerlerinin boş kalması veya çok az istek alması gibi durumların önüne geçilmiş olur.
+Kısacası, belirli bir şemaya (örneğin eşit dağılım veya yüzde bazlı dağılım gibi) göre yükü çeşitli hizmetler arasında paylaştırırlar.
+Yük dengeleyiciler, bir uygulamanın genel performansı ve nihayetinde kullanıcı deneyimi için temel bir öneme sahiptir.
