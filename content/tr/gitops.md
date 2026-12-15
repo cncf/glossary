@@ -2,7 +2,7 @@
 title: GitOps
 status: Completed
 category: Concept
-tags: ["methodology", "", ""]
+tags: ["metodoloji", "", ""]
 ---
 
 GitOps, yazılım uygulamalarını ve altyapıyı; Git gibi bir sürüm kontrol sisteminde tanımlanan hedeflenen durumları ile gerçek durumlarını sürekli değerlendirerek ve uzlaştırarak (reconcile) yönetmeye yönelik bir dizi uygulamadır.
@@ -15,7 +15,7 @@ Bu süreçler gerektiğinde canlı sistemi güncelleyerek uygulamalar, altyapı 
 
 ## Hangi Sorunları Çözer
 
-Altyapı ve uygulama yapılandırmalarını yönetmeye yönelik geleneksel yaklaşımlar; yapılandırma sapmasına (configuration drift), başarısız dağıtımlara, tutarsız ortamlara ve geçmiş değişikliklerin izlenmesinde zorluklara yol açabilir.
+Altyapı ve uygulama yapılandırmalarını yönetmeye yönelik geleneksel yaklaşımlar; yapılandırma sapmasına, başarısız dağıtımlara, tutarsız ortamlara ve geçmiş değişikliklerin izlenmesinde zorluklara yol açabilir.
 Bu durumlar kararsızlığa neden olur ve bakım yükünü artırır.
 Yapılandırma sapmasını yöneten tek bir doğruluk kaynağı bulunmadığında, bu sapmanın tespit edilmesi ve çözülmesi güçleşir; bu da kesintileri veya arızaları giderme süresini uzatır.
 
@@ -23,4 +23,4 @@ Yapılandırma sapmasını yöneten tek bir doğruluk kaynağı bulunmadığınd
 
 GitOps; kuruluşların altyapı, uygulama geliştirme ve dağıtım yaşam döngüsünün tamamını tek ve birleşik bir süreç üzerinden yönetmelerine yardımcı olur.
 
-GitOps, değişikliklerin şeffaflığı ve izlenebilirliği, bildirimsel (declarative) durumlar sayesinde güvenilirlik ve güvenlik, ayrıca geri alma (rollback), eski sürüme dönme ve kendi kendini iyileştirme (self-healing) özellikleri gibi pek çok avantaj sağlar.
+GitOps, değişikliklerin şeffaflığı ve izlenebilirliği, bildirimsel durumlar sayesinde güvenilirlik ve güvenlik, ayrıca geri alma, eski sürüme dönme ve kendi kendini iyileştirme özellikleri gibi pek çok avantaj sağlar.
