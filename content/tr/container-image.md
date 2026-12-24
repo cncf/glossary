@@ -2,7 +2,7 @@
 title: Konteyner İmajı
 status: Completed
 category: Kavram
-tags: ["uygulama", "temel kavram", ""]
+tags: ["", "", ""]
 ---
 
 Konteyner imajı, bir [konteynerin](/tr/container/) oluşturulması için gerekli tüm bağımlılıkları içeren, değiştirilemez (immutable) ve statik bir dosyadır.
