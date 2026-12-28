@@ -148,6 +148,7 @@ González
 good
 Google
 guide
+HAProxy
 help
 Heroku
 hide
@@ -160,12 +161,14 @@ iamnoah
 ICLA
 indisponibilidad
 infrastructure
+Ingress
 Initiative
 inmutable
 integration
 interface
 io
 IoT
+IP
 issue
 issues
 Jason
@@ -224,6 +227,7 @@ Netflix
 Network
 networking
 new
+Nginx
 Nicolas
 Node
 Not
@@ -322,6 +326,7 @@ title
 TLS
 to
 toc
+Traefik
 translate
 transmisión
 Transport
