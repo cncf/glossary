@@ -14,7 +14,7 @@ Las aplicaciones nativas para la nube de hoy en día incluyen aplicaciones que s
 ## Problema que aborda
 
 Tradicionalmente, los entornos on-premises proporcionaban recursos informáticos de una manera bastante personalizada.
-Cada centro de datos tenía servicios que [acoplaban estrechamente](/es/tightly-coupled-architectures/) aplicaciones a entornos específicos,
+Cada centro de datos tenía servicios que [acoplaban estrechamente](/es/tightly-coupled-architecture/) aplicaciones a entornos específicos,
 a menudo dependiendo en gran medida del aprovisionamiento manual de infraestructura, como [máquinas virtuales](/es/virtual-machine/) y servicios.
 Esto, a su vez, restringió a los desarrolladores y sus aplicaciones a ese centro de datos en específico.
 Las aplicaciones que no fueron diseñadas para la nube no pudieron aprovechar las capacidades de resiliencia y escalabilidad de un entorno de nube.
