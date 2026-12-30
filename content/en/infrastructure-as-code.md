@@ -14,7 +14,7 @@ usually through shell scripts or other configuration tools.
 Building applications in a cloud native way requires infrastructure to be disposable and reproducible. 
 It also needs to [scale](/scalability/) on-demand in an automated and repeatable way, potentially without human intervention. 
 Manual provisioning cannot meet the responsiveness and scale requirements of [cloud native applications](/cloud-native-apps/). 
-Manual infrastructure changes are not reproducible, quickly run into scale limits, and introduces misconfiguration errors.
+Manual infrastructure changes are not reproducible, quickly run into scale limits, and introduce misconfiguration errors.
 
 ## How it helps
 

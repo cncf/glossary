@@ -32,7 +32,7 @@ follows an [agile](/agile-software-development/) rather than waterfall approach 
 Teams can make small iterative improvements and identify problems earlier on. 
 This approach allows engineers to adopt security and secure development practices 
 as early as the design and architecture phase. 
-Testing throughout the development cycle, decreases the time required for testing before a software release. 
+Testing throughout the development cycle decreases the time required for testing before a software release. 
 
 Many software tools and SaaS solutions help shift these practices left. 
 However, shift left can also be implemented through improved processes and cultural changes within a team.

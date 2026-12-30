@@ -5,7 +5,7 @@ category: concept
 tags: ["methodology", "application", ""]
 ---
 
-Canary deployments is a deployment strategy that starts with two environments: 
+Canary deployment is a deployment strategy that starts with two environments: 
 one with live traffic and the other containing the updated code without live traffic. 
 The traffic is gradually moved from the original version of the application to the updated version. 
 It can start by moving 1% of live traffic, then 10%, 25%, and so on, 

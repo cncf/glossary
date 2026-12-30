@@ -7,11 +7,11 @@ tags: ["infrastructure", "fundamental", ""]
 
 A datacenter is a specialized building or facility designed to house computers, most often servers. 
 These datacenters tend to be connected to high-speed internet lines, especially when focused on [cloud computing](/cloud-computing/). 
-The buildings housing datacenters are equipped to maintain service even during adverse events, including generators that provide power during outages and powerful air conditioning that keep the heat-producing computers cool. 
+The buildings housing datacenters are equipped to maintain service even during adverse events, including generators that provide power during outages and powerful air conditioning that keeps the heat-producing computers cool. 
 
 ## Problem it addresses
 
-Before datacenters became prevalent in the late 1990ies, there were mainly individual computers with specific tasks or those used by individuals to do their work.
+Before datacenters became prevalent in the late 1990s, there were mainly individual computers with specific tasks or those used by individuals to do their work.
 
 But computers have limited resources (disk, RAM, and CPU). 
 That means that applications running on them have the same hard constraints, limiting the kinds of applications it can run.
