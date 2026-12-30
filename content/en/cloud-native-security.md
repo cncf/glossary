@@ -28,4 +28,4 @@ Manual audits and checks are largely replaced with automated scans.
 Rapid code release pipelines are integrated with tools that scan code for vulnerabilities before they’re compiled. 
 Open source libraries are pulled from trusted sources and monitored for vulnerabilities. 
 Instead of slowing change a cloud native security model embraces it 
-by frequently updated vulnerable components or ensuring infrastructure is regularly replaced.
+by frequently updating vulnerable components or ensuring infrastructure is regularly replaced.

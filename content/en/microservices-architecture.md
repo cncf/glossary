@@ -10,7 +10,7 @@ Take Netflix as an example.
 Its interface allows you to access, search, and preview videos.
 These capabilities are likely powered by smaller services that each handle one functionality, e.g., authentication, search, and running previews in your browser.
 
-This architectural approach allows developers to push out new features or update functionality much faster than if they were all tightly coupled, such as in a [monolithic application](/monolithic-apps/) (more to that below).
+This architectural approach allows developers to push out new features or update functionality much faster than if they were all tightly coupled, such as in a [monolithic application](/monolithic-apps/) (more on that below).
 
 ## Problem it addresses
 
@@ -31,5 +31,5 @@ Microservices architecture is a response to these challenges.
 
 Separating functionality into different microservices makes them easier to deploy, update, and scale independently.
 It also allows different teams to work simultaneously on a small part of a bigger application without inadvertently negatively impacting the rest of the app.
-While a microservices architecture solves many problems, it also creates operational overhead — the things you need to deploy and keep track of increase by order of magnitude.
+While a microservices architecture solves many problems, it also creates operational overhead — the things you need to deploy and keep track of increase by an order of magnitude.
 Many [cloud-native technologies](/cloud-native-tech/) aim to make microservices easier to deploy and manage.

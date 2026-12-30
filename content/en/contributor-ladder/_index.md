@@ -98,7 +98,7 @@ Involuntary removal of a contributor happens when responsibilities and requireme
 This may include repeated patterns of inactivity, extended periods of inactivity, and/or a violation of the code of conduct. 
 This process is important because it protects the community and its deliverables while also opening up opportunities for new contributors to step in. 
 
-The grace period will be something between 15-30 days where the maintainers will actively try to reactivate an unresponsive contributor. In case of a localization team if an approver becomes unresponsive leading to a minority of nesseccary approvers, localization contributors will be asked to step up to become an approver.
+The grace period will be something between 15-30 days where the maintainers will actively try to reactivate an unresponsive contributor. In case of a localization team if an approver becomes unresponsive leading to a minority of necessary approvers, localization contributors will be asked to step up to become an approver.
 
 ## Stepping Down/Emeritus Process
 

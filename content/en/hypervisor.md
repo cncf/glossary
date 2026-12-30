@@ -6,7 +6,7 @@ tags: ["application", "", ""]
 ---
 
 A hypervisor enables [virtualization](/virtualization/)
-by taking the advantage of [bare metal machine](/bare-metal-machine/) resources
+by taking advantage of [bare metal machine](/bare-metal-machine/) resources
 (CPU, Memory, Network, and Storage), dividing them into sub-parts, 
 and allocating resources accordingly to create  [virtual machines (VM)](/virtual-machine/)
 until the underlying host reaches its performance limits.

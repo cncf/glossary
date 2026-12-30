@@ -142,7 +142,7 @@ Many definitions are one-sided, especially if provided by a vendor.
 The Glossary must contain vendor-neutral, globally accepted definitions.
 
 **Don't plagiarize**. The same rules apply to Glossary as to any other serious publication. 
-Don't copy and paste other people's work unless you are quoting and contributing it to them. 
+Don't copy and paste other people's work unless you are quoting and attributing it to them. 
 If you like a particular section of a definition, paraphrase it in your own words.
 
 **Reference authoritative resources**. When possible, link to authoritative resources such as project docs. 
@@ -182,7 +182,7 @@ to get a feeling for the level of detail and difficulty and when examples are ap
 
 ## Sign Language Video Style Guide {#sign-language-style-guide}
 
-If you are contributing a sign language video, please follow these guidelines to ensure our videos are clear, informative, and accessible to a wide audience (Including hearing community members).
+If you are contributing a sign language video, please follow these guidelines to ensure our videos are clear, informative, and accessible to a wide audience (including hearing community members).
 
 
 ### Technical equipment
@@ -264,7 +264,7 @@ All you need is a high-resolution camera and a stand. A modern smartphone should
 
 ## The review process: What to expect
 
-Please note that we are currently only a handfull maintainers doing this in their spare time. 
+Please note that we are currently only a handful of maintainers doing this in their spare time. 
 Occasionally, we'll be able to review terms quickly; on other occasions, it may take some time—we appreciate your patience. 
 If you have any questions, please contact us in the #glossary Slack channel 
 (for where and how to find it, please refer to our [How To Contribute](/contribute/) doc).

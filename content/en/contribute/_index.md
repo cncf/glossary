@@ -58,7 +58,7 @@ Alternatively, you could add an alias to your `gitconfig` by running `git config
 To facilitate the reviewing process, please use [semantic line breaks](https://sembr.org).
 We recommend checking out this [markdown cheat sheet](https://www.markdownguide.org/cheat-sheet/) 
 to correctly format Markdown text in GitHub (e.g., hyperlink, bold, italic).
-And when naming .md files, please use lowercase letters and hyphens instead of spaces to separate words and avoid parenthesis.
+And when naming .md files, please use lowercase letters and hyphens instead of spaces to separate words and avoid parentheses.
 
 ## Style guide
 
@@ -92,7 +92,7 @@ For the next steps, please refer to the [Submitting a new term (creating a PR)](
 
 **Note**: you can start working on an issue after the maintainers assigned it to you. 
 You can only claim one term at a time. 
-Workig on multiple terms is sequential, you must complete a term before claiming the next one.
+Working on multiple terms is sequential; you must complete a term before claiming the next one.
 
 ## Propose new terms {#propose-new-terms}
 

@@ -23,4 +23,4 @@ Agile software development contains all the phases of traditional (waterfall-lik
 like requirements engineering, planning, implementation, review, testing and delivery. 
 The biggest difference is that the whole time span of a software project is sliced into iterations, which each contain all those phases. 
 After each iteration, the created value can be reviewed with the customer and requirements can be adjusted towards the end goal. 
-Additionally the development team retrospects on which actions items to take in order to improve the process itself. 
+Additionally the development team retrospects on which action items to take in order to improve the process itself. 

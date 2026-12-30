@@ -26,6 +26,6 @@ DevOps turns this approach upside down.
 ## How it helps
 
 Having one team own the entire lifecycle of an application results in 
-minimized handoffs, reduce risk when deploying into production, better code quality 
+minimized handoffs, reduced risk when deploying into production, better code quality 
 as teams are also responsible for how code performs in production 
 and increased employee satisfaction due to more autonomy and ownership.

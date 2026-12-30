@@ -15,7 +15,7 @@ including steady-state, hypothesis, continuous verification, lesson learned, and
 
 The main priority for [site reliability engineers](/site-reliability-engineering/) (SREs) and cyber security engineers is 
 to restore service as fast as possible with the goal of achieving zero downtime and minimizing business impact. 
-SREs and cyber security engineers deal both with pre-failure and post-failure incidents situations. 
+SREs and cyber security engineers deal both with pre-failure and post-failure incident situations. 
 Most security issues are challenging to discover and patch quickly, impacting application or system functionality. 
 Additionally, security incidents are usually tricky to uncover during the development phase.
 

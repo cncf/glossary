@@ -18,7 +18,7 @@ Traditionally, application servers are configured per environment, and applicati
 Any misconfiguration between environments is problematic and often leads to downtime or failed deployments. 
 An application's environment needs to be repeatable and well-defined; 
 otherwise, the chance of environment-related bugs increases. 
-When application environments are configured inadequately or inaccurate, 
+When application environments are configured inadequately or inaccurately, 
 [horizontal](/horizontal-scaling/) and [vertical](/vertical-scaling/) scaling of applications becomes challenging. 
 
 ## How it helps

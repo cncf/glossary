@@ -32,4 +32,4 @@ It enables teams to build high visibility and high availability [distributed sys
 In addition, by allowing rapid deployments, CaaS increases team development velocity. 
 While containers ensure a consistent deployment target, 
 CaaS lowers engineering operating costs 
-by reducing needed [DevOps](/devops/) resources needed to manage a deployment.
+by reducing the [DevOps](/devops/) resources needed to manage a deployment.

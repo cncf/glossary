@@ -13,4 +13,4 @@ Today, most applications we use are at least partly stateful. In cloud native en
 stateful apps are a challenge. This is because [cloud native apps](/cloud-native-apps/) are very dynamic.
 They can be scaled up and down, restarted, and moved around but still need to be able to access their state.
 
-Therefore, stateful apps needs some kind of storage that is accessible from anywhere, like databases.
+Therefore, stateful apps need some kind of storage that is accessible from anywhere, like databases.
