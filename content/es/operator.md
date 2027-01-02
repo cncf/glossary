@@ -13,13 +13,13 @@ lo que permite instalar y gestionar de forma automatizada aplicaciones y recurso
 
 Cuando queremos ejecutar una aplicación [con estado](/es/stateful-apps/) compleja, como un clúster de base de datos,
 tenemos que ocuparnos de muchas tareas operativas para mantenerla en funcionamiento.
-Esto es especialmente cierto para propiedades como la alta disponibilidad y la operación sin tiempo de inactividad.
+Esto es especialmente cierto para propiedades como la alta disponibilidad y la operación sin tiempo de interrupción (zero downtime).
 ¿Cómo se comporta el clúster ante una actualización o un fallo?
 ¿Cómo podemos escalarlo hacia arriba o hacia abajo de forma segura?
 Estas cuestiones dependen mucho del tipo de tecnología,
 porque no todos los clústeres de base de datos se comportan igual al escalar o al fallar.
 Por eso Kubernetes no puede ofrecer una forma general de manejar estos escenarios.
-Además, este conocimiento suele tenerlo y aplicarlo una persona administradora, también llamada operador.
+Además, este conocimiento suele tenerlo y aplicarlo una persona que lo administra, también llamada operador.
 Pero en el mundo nativo de la nube, altamente automatizado, no siempre podemos depender de la intervención manual de una persona para realizar estas operaciones críticas.
 
 ## ¿Cómo ayuda?
