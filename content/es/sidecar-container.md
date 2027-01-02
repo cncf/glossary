@@ -2,7 +2,6 @@
 title: Contenedor sidecar
 status: Completed
 category: Concepto
-tags: ["arquitectura", "aplicación", ""]
 ---
 
 El contenedor sidecar es una implementación del patrón sidecar.
@@ -11,8 +10,8 @@ que corre en el contenedor principal, y comparte su ciclo de vida.
 
 ## Problema que aborda
 
-Hay situaciones comunes a distintas plataformas en las que conviene agrupar [contenedores](/es/container/)
-y su ciclo de vida para resolver tareas
+Hay situaciones en plataformas distintas donde es conveniente agrupar [contenedores](/es/container/)
+y su ciclo de vida para resolver escenarios
 como el registro de eventos, el monitoreo y el rastreo de solicitudes, pero también la seguridad y las redes.
 Antes de este enfoque, el registro de eventos solía implementarse en el código de la aplicación,
 dentro del contenedor.
