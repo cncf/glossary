@@ -2,10 +2,10 @@
 title: Ingress
 status: Completed
 category: Tecnología
-tags: ["redes", "fundamentos", ""]
+tags: ["fundamentos"]
 ---
 
-Un Ingress es un conjunto de reglas que ayuda a gestionar el tráfico que llega desde internet hacia un contenedor o un grupo de contenedores que se ejecutan en un [clúster](/es/cluster/).
+Un Ingress es un conjunto de reglas que ayudan a gestionar el tráfico que llega desde internet hacia un contenedor o a un grupo de contenedores que se ejecutan en un [clúster](/es/cluster/).
 Está formado por dos elementos: el recurso Ingress y el controlador de Ingress.
 El recurso Ingress es un archivo de configuración que se guarda junto a otros archivos de manifiesto y permite a los administradores configurar el enrutamiento del tráfico externo.
 El controlador de Ingress es la tecnología de servidor web que realiza el enrutamiento del tráfico según la configuración del recurso Ingress.
